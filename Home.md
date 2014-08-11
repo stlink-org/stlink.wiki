@@ -67,12 +67,6 @@ and connecting to the server through telnet yields a successful installation
 
 `telnet localhost 4444`
 
-> Trying ::1...
-
-> telnet: connect to address ::1: Connection refused
-
-> Trying 127.0.0.1...
-
 > Connected to localhost.
 
 > Escape character is '^]'.
