@@ -5,11 +5,12 @@ Windows pre-compiled binaries are available at http://www.emb4fun.de/archive/stl
 
 FAQ:
 Q: Where can I get help? Is there a forum or maybe a mailing list?
+
 A: todo
 
 Q: How can I install stlink and flash binaries on Mac OS X ? 
-A: **20140811: ** installed on Mac OS X 10.9.4 with ports method,
- however STlink v2 does not seem to work with libusb
+
+A: **20140811: ** installed on Mac OS X 10.9.4 with ports method, however STlink v2 does not seem to work with libusb
 
 [https://coderwall.com/p/oznj_q](https://coderwall.com/p/oznj_q)
 
