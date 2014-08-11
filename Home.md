@@ -7,8 +7,9 @@ FAQ:
 Q: Where can I get help? Is there a forum or maybe a mailing list?
 A: todo
 
-**20140811: **
-installed on Mac OS X 10.9.4
+Q: How can I install stlink and flash binaries on Mac OS X ? 
+A: **20140811: ** installed on Mac OS X 10.9.4 with ports method,
+ however STlink v2 does not seem to work with libusb
 
 [https://coderwall.com/p/oznj_q](https://coderwall.com/p/oznj_q)
 
