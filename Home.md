@@ -41,6 +41,8 @@ However, installation of openOCD has been successful:
 
 `/opt/local/bin/openocd --version`
 
+> Open On-Chip Debugger 0.7.0 (2014-08-11-22:12)
+
 `openocd -f /opt/local/share/openocd/scripts/interface/stlink-v2.cfg -f /opt/local/share/openocd/scripts/target/stm32f1x_stlink.cfg `
 
 > Open On-Chip Debugger 0.8.0 (2014-08-11-15:36)
