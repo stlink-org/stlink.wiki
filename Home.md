@@ -36,6 +36,7 @@ Then trying to flash the image with STLINK v2 :
 > [!] send_recv
 
 However, installation of openOCD has been successful:
+
 `sudo port install openocd +jlink +stlink +ft2232`
 
 `/opt/local/bin/openocd --version`
