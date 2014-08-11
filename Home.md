@@ -10,7 +10,7 @@ A: todo
 
 Q: How can I install stlink and flash binaries on Mac OS X ? 
 
-A: **20140811: ** installed on Mac OS X 10.9.4 with ports method, however STlink v2 does not seem to work with libusb
+A: **20140811: ** installed on Mac OS X 10.9.4 with ports method, however STlink v2 does not seem to work with libusb if you upgrade to the newest firmware !! Only older firmware on STlink v2 works.
 
 [https://coderwall.com/p/oznj_q](https://coderwall.com/p/oznj_q)
 
@@ -37,7 +37,39 @@ Then trying to flash the image with STLINK v2 :
 
 > [!] send_recv
 
-However, installation of openOCD has been successful:
+After downgrading the firmware, flashing works 
+ST-Link/V2 debugger with downgraded V2.14.3 firmware:
+https://drive.google.com/folderview?id=0Bzv7UpKpOQhnbXJVVEg4VUo2M1k
+as described here:
+http://community.spark.io/t/how-to-flash-a-brand-new-freshly-soldered-stm32f103-chip/3906
+
+`./st-flash write ~/Downloads/irq.bin 0x8000000`
+
+> 2014-08-11T23:14:52 INFO src/stlink-common.c: Loading device parameters....
+
+> 2014-08-11T23:14:52 INFO src/stlink-common.c: Device connected is: F1 Medium-density device, id 0x20036410
+
+> 2014-08-11T23:14:52 INFO src/stlink-common.c: SRAM size: 0x5000 bytes (20 KiB), Flash: 0x20000 bytes (128 KiB) in 
+> pages of 1024 bytes
+
+> 2014-08-11T23:14:52 INFO src/stlink-common.c: Attempting to write 24904 (0x6148) bytes to stm32 address: 134217728 
+> (0x8000000)
+
+> Flash page at addr: 0x08006000 erased
+
+> 2014-08-11T23:14:53 INFO src/stlink-common.c: Finished erasing 25 pages of 1024 (0x400) bytes
+
+> 2014-08-11T23:14:53 INFO src/stlink-common.c: Starting Flash write for VL/F0 core id
+
+> 2014-08-11T23:14:53 INFO src/stlink-common.c: Successfully loaded flash loader in sram 24/24 pages written
+
+> 2014-08-11T23:14:54 INFO src/stlink-common.c: Starting verification of write complete
+
+> 2014-08-11T23:14:54 INFO src/stlink-common.c: Flash written and verified! jolly good!
+
+
+
+Installation of openOCD on Mac OS X with STlink-v2 has been successful:
 
 `sudo port install openocd +jlink +stlink +ft2232`
 
@@ -75,5 +107,5 @@ and connecting to the server through telnet yields a successful installation
 
 > Open On-Chip Debugger
 
-any hints ?
+
 
